@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations — Northstar Travel Co.</title>
+  <meta name="description" content="Explore our destinations across every continent. Click a region to discover curated itineraries and highlights.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="nav nav--hero" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Northstar Travel Co. Home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 20,12 30,12 22,19 25,30 16,23 7,30 10,19 2,12 12,12"/></svg>
+        Northstar Travel
+      </a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="trips.html" class="nav__link">Trips</a>
+        <a href="destinations.html" class="nav__link">Destinations</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── Page Header ─── -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Destinations</span>
+      </div>
+      <h1>Destinations</h1>
+      <p>Click a region to explore its highlights and discover curated trips.</p>
+    </div>
+  </header>
+
+  <!-- ─── Main Content ─── -->
+  <main id="main" class="section">
+    <div class="container">
+
+      <div class="text-center reveal" style="margin-bottom: var(--space-2xl);">
+        <span class="section-tag">Explore the Globe</span>
+        <h2>Where Will You Go Next?</h2>
+        <p class="section-subtitle">From bustling cities to untouched wilderness — our destinations span every corner of the earth. Click a region to learn more.</p>
+      </div>
+
+      <!-- Interactive Destination Grid -->
+      <div class="dest-grid stagger">
+
+        <!-- Europe -->
+        <div class="dest-card" data-region="europe" role="button" tabindex="0" aria-label="Explore Europe">
+          <div class="dest-card__bg" style="background: url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__arrow">→</div>
+          <div class="dest-card__content">
+            <div class="dest-card__title">Europe</div>
+            <div class="dest-card__count">48 trips · 22 countries</div>
+          </div>
+        </div>
+
+        <!-- Asia -->
+        <div class="dest-card" data-region="asia" role="button" tabindex="0" aria-label="Explore Asia">
+          <div class="dest-card__bg" style="background: url('https://images.unsplash.com/photo-1480796927426-f609979314bd?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__arrow">→</div>
+          <div class="dest-card__content">
+            <div class="dest-card__title">Asia</div>
+            <div class="dest-card__count">36 trips · 15 countries</div>
+          </div>
+        </div>
+
+        <!-- Africa -->
+        <div class="dest-card" data-region="africa" role="button" tabindex="0" aria-label="Explore Africa">
+          <div class="dest-card__bg" style="background: url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__arrow">→</div>
+          <div class="dest-card__content">
+            <div class="dest-card__title">Africa</div>
+            <div class="dest-card__count">24 trips · 10 countries</div>
+          </div>
+        </div>
+
+        <!-- The Americas -->
+        <div class="dest-card" data-region="americas" role="button" tabindex="0" aria-label="Explore the Americas">
+          <div class="dest-card__bg" style="background: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__arrow">→</div>
+          <div class="dest-card__content">
+            <div class="dest-card__title">The Americas</div>
+            <div class="dest-card__count">42 trips · 18 countries</div>
+          </div>
+        </div>
+
+        <!-- Oceania -->
+        <div class="dest-card" data-region="oceania" role="button" tabindex="0" aria-label="Explore Oceania">
+          <div class="dest-card__bg" style="background: url('https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__arrow">→</div>
+          <div class="dest-card__content">
+            <div class="dest-card__title">Oceania</div>
+            <div class="dest-card__count">18 trips · 5 countries</div>
+          </div>
+        </div>
+
+        <!-- Arctic & Antarctic -->
+        <div class="dest-card" data-region="arctic" role="button" tabindex="0" aria-label="Explore Arctic and Antarctic">
+          <div class="dest-card__bg" style="background: url('https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;"></div>
+          <div class="dest-card__overlay"></div>
+          <div class="dest-card__arrow">→</div>
+          <div class="dest-card__content">
+            <div class="dest-card__title">Arctic & Antarctic</div>
+            <div class="dest-card__count">8 trips · Polar regions</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Destination Detail Panel -->
+      <div class="dest-detail reveal" style="margin-top: var(--space-xl);">
+        <div class="dest-detail__header">
+          <div>
+            <h3 class="dest-detail__title">Select a Region</h3>
+            <p class="dest-detail__desc" style="color: var(--clr-text-muted); margin-top: var(--space-sm);">Click on any region card above to view details, highlights, and available trips.</p>
+          </div>
+          <button class="dest-detail__close" aria-label="Close details">&times;</button>
+        </div>
+        <div class="dest-detail__highlights"></div>
+        <div style="margin-top: var(--space-xl);">
+          <a href="trips.html" class="btn btn-primary btn-sm">Browse All Trips →</a>
+        </div>
+      </div>
+
+      <!-- Travel Inspiration Section -->
+      <div class="section" style="padding-bottom: 0;">
+        <div class="text-center reveal">
+          <span class="section-tag">Travel Inspiration</span>
+          <h2>Popular Experiences</h2>
+          <p class="section-subtitle">Don't know where to start? Here are some of the most loved travel themes from our community.</p>
+        </div>
+
+        <div class="grid grid-4 stagger" style="margin-top: var(--space-2xl);">
+          <div class="why-us__card">
+            <div class="why-us__icon">🏖️</div>
+            <h4 class="why-us__title">Beach & Islands</h4>
+            <p class="why-us__text">Crystal waters, white sand, and tropical bliss.</p>
+          </div>
+          <div class="why-us__card">
+            <div class="why-us__icon">🏔️</div>
+            <h4 class="why-us__title">Mountain Treks</h4>
+            <p class="why-us__text">Conquer peaks and witness breathtaking panoramas.</p>
+          </div>
+          <div class="why-us__card">
+            <div class="why-us__icon">🏛️</div>
+            <h4 class="why-us__title">Cultural Heritage</h4>
+            <p class="why-us__text">Ancient ruins, museums, and living traditions.</p>
+          </div>
+          <div class="why-us__card">
+            <div class="why-us__icon">🦒</div>
+            <h4 class="why-us__title">Wildlife Safaris</h4>
+            <p class="why-us__text">Get close to nature's most magnificent creatures.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="var(--clr-accent)"><polygon points="16,2 20,12 30,12 22,19 25,30 16,23 7,30 10,19 2,12 12,12"/></svg>
+            Northstar Travel
+          </div>
+          <p class="footer__desc">Award-winning travel experiences crafted with passion.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+            <a href="#" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <ul class="footer__links">
+            <li><a href="trips.html">All Trips</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="#">Group Tours</a></li>
+            <li><a href="#">Private Journeys</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="contact.html">Help Center</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Northstar Travel Co. All rights reserved.</span>
+        <span>Made by Arad Okanin | <a href="https://aradokanin.com" style="color:var(--clr-primary-light);">aradokanin.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

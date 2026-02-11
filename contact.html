@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Northstar Travel Co.</title>
+  <meta name="description" content="Get in touch with Northstar Travel Co. We'd love to help you plan your next adventure. Reach out via our contact form, email, or phone.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="nav nav--hero" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Northstar Travel Co. Home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 20,12 30,12 22,19 25,30 16,23 7,30 10,19 2,12 12,12"/></svg>
+        Northstar Travel
+      </a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="trips.html" class="nav__link">Trips</a>
+        <a href="destinations.html" class="nav__link">Destinations</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── Page Header ─── -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Contact</span>
+      </div>
+      <h1>Contact Us</h1>
+      <p>Have a question or ready to plan your trip? We'd love to hear from you.</p>
+    </div>
+  </header>
+
+  <!-- ─── Main Content ─── -->
+  <main id="main" class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Form -->
+        <div class="reveal-left">
+          <h2 style="margin-bottom: var(--space-sm);">Send Us a Message</h2>
+          <p style="color: var(--clr-text-muted); margin-bottom: var(--space-xl);">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Full Name <span class="required">*</span></label>
+              <input type="text" id="contact-name" class="form-input" placeholder="John Smith" autocomplete="name">
+              <div class="form-error" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address <span class="required">*</span></label>
+              <input type="email" id="contact-email" class="form-input" placeholder="john@example.com" autocomplete="email">
+              <div class="form-error" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject <span class="required">*</span></label>
+              <input type="text" id="contact-subject" class="form-input" placeholder="Trip Inquiry">
+              <div class="form-error" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-trip">Trip Interest</label>
+              <select id="contact-trip" class="form-input">
+                <option value="">Select a trip (optional)</option>
+                <option>Swiss Alps Explorer</option>
+                <option>Maldives Paradise</option>
+                <option>Ancient Japan Trail</option>
+                <option>Kenya & Tanzania Safari</option>
+                <option>Patagonia Expedition</option>
+                <option>Mediterranean Odyssey</option>
+                <option>Australian Outback & Reef</option>
+                <option>Antarctic Expedition</option>
+                <option>Costa Rica Escape</option>
+                <option>Bali Spiritual Retreat</option>
+                <option>Norwegian Fjords Cruise</option>
+                <option>Moroccan Discovery</option>
+                <option>Iceland Ring Road</option>
+                <option>Peru & Machu Picchu</option>
+                <option>New Zealand Grand Tour</option>
+                <option>Custom / Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message <span class="required">*</span></label>
+              <textarea id="contact-message" class="form-textarea" placeholder="Tell us about your travel dreams..."></textarea>
+              <div class="form-error" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message →</button>
+          </form>
+        </div>
+
+        <!-- Business Info + FAQ -->
+        <div class="reveal-right">
+          <h3 style="margin-bottom: var(--space-lg);">Get In Touch</h3>
+
+          <div class="info-card">
+            <div class="info-card__icon">📍</div>
+            <div>
+              <div class="info-card__title">Visit Us</div>
+              <div class="info-card__text">42 Explorer Lane, Suite 200<br>Vancouver, BC V6B 1A1, Canada</div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__icon">📧</div>
+            <div>
+              <div class="info-card__title">Email Us</div>
+              <div class="info-card__text">hello@northstartravel.co<br>bookings@northstartravel.co</div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__icon">📞</div>
+            <div>
+              <div class="info-card__title">Call Us</div>
+              <div class="info-card__text">+1 (604) 555-0142<br>Mon – Fri, 9am – 6pm PST</div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__icon">💬</div>
+            <div>
+              <div class="info-card__title">Live Chat</div>
+              <div class="info-card__text">Available on our website<br>Mon – Sat, 8am – 10pm PST</div>
+            </div>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <h3 style="margin-top: var(--space-2xl); margin-bottom: var(--space-sm);">Frequently Asked Questions</h3>
+
+          <div class="accordion">
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>How far in advance should I book?</span>
+                <span class="accordion__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  We recommend booking at least 3–6 months in advance for most trips. For peak-season destinations (like Europe in summer or African safaris during migration season), 6–9 months is ideal. That said, we occasionally have last-minute availability — just ask!
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>Can I customize a trip itinerary?</span>
+                <span class="accordion__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Absolutely! Every one of our trips can be tailored to your preferences. Whether you want to add extra days, swap activities, upgrade accommodations, or combine multiple destinations — our travel designers will work with you to create the perfect itinerary.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>What's included in the trip price?</span>
+                <span class="accordion__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Our trip prices typically include accommodations, local transportation, guided activities, select meals, and 24/7 in-destination support. International flights are usually booked separately so you can use your preferred airline or loyalty program. A detailed breakdown is provided with every itinerary proposal.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>What is your cancellation policy?</span>
+                <span class="accordion__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  We offer flexible cancellation with a full refund up to 60 days before departure, and a 50% refund up to 30 days before. Within 30 days, cancellations are non-refundable, but we can often reschedule your trip. We also offer optional cancellation protection insurance for complete peace of mind.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>Do you offer group discounts?</span>
+                <span class="accordion__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Yes! Groups of 6 or more receive a 10% discount, and groups of 12+ receive 15% off. We also offer custom group itineraries for corporate retreats, family reunions, and special celebrations. Contact us for a personalized quote.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion__item">
+              <button class="accordion__header" aria-expanded="false">
+                <span>Is travel insurance included?</span>
+                <span class="accordion__icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </button>
+              <div class="accordion__body">
+                <div class="accordion__content">
+                  Basic travel protection is included with every booking. For comprehensive coverage including medical emergencies, trip interruption, and cancellation protection, we offer an upgraded insurance package through our partner. We strongly recommend it for international travel.
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ─── CTA ─── -->
+  <section class="section newsletter">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="text-center reveal">
+        <h2>Not Sure Where to Start?</h2>
+        <p class="section-subtitle" style="color:rgba(255,255,255,.8);">Browse our curated trips and let the destination find you.</p>
+        <div style="margin-top: var(--space-xl);">
+          <a href="trips.html" class="btn btn-accent">Explore All Trips →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="var(--clr-accent)"><polygon points="16,2 20,12 30,12 22,19 25,30 16,23 7,30 10,19 2,12 12,12"/></svg>
+            Northstar Travel
+          </div>
+          <p class="footer__desc">Award-winning travel experiences crafted with passion.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+            <a href="#" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <ul class="footer__links">
+            <li><a href="trips.html">All Trips</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="#">Group Tours</a></li>
+            <li><a href="#">Private Journeys</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="contact.html">Help Center</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Northstar Travel Co. All rights reserved.</span>
+        <span>Made by Arad Okanin | <a href="https://aradokanin.com" style="color:var(--clr-primary-light);">aradokanin.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

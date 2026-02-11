@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Trips — Northstar Travel Co.</title>
+  <meta name="description" content="Browse our full collection of curated travel experiences. Filter by region, budget, and duration to find your perfect adventure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ─── Navigation ─── -->
+  <nav class="nav nav--hero" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Northstar Travel Co. Home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><polygon points="16,2 20,12 30,12 22,19 25,30 16,23 7,30 10,19 2,12 12,12"/></svg>
+        Northstar Travel
+      </a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="trips.html" class="nav__link">Trips</a>
+        <a href="destinations.html" class="nav__link">Destinations</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <div class="nav__actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── Page Header ─── -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Trips</span>
+      </div>
+      <h1>Our Trips</h1>
+      <p>Curated adventures for every kind of traveler. Find your next journey.</p>
+    </div>
+  </header>
+
+  <!-- ─── Main Content ─── -->
+  <main id="main" class="section">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <form class="filter-bar reveal" onsubmit="return false;">
+        <div class="filter-group">
+          <label for="filter-region">Region</label>
+          <select id="filter-region">
+            <option value="all">All Regions</option>
+            <option value="europe">Europe</option>
+            <option value="asia">Asia</option>
+            <option value="africa">Africa</option>
+            <option value="americas">The Americas</option>
+            <option value="oceania">Oceania</option>
+            <option value="arctic">Arctic & Antarctic</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-budget">Budget</label>
+          <select id="filter-budget">
+            <option value="all">Any Budget</option>
+            <option value="0-2000">Under $2,000</option>
+            <option value="2000-4000">$2,000 – $4,000</option>
+            <option value="4000-6000">$4,000 – $6,000</option>
+            <option value="6000-99999">$6,000+</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-duration">Duration</label>
+          <select id="filter-duration">
+            <option value="all">Any Duration</option>
+            <option value="1-5">1 – 5 Days</option>
+            <option value="6-10">6 – 10 Days</option>
+            <option value="11-15">11 – 15 Days</option>
+            <option value="16-99">16+ Days</option>
+          </select>
+        </div>
+        <button id="filter-reset" class="btn btn-outline btn-sm">Reset</button>
+      </form>
+
+      <!-- Trip Cards Grid -->
+      <div class="grid grid-3 stagger">
+
+        <!-- Trip 1 -->
+        <div class="card trip-card" data-region="europe" data-budget="3299" data-duration="10">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Popular</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Adventure</span>
+              <span class="tag">Nature</span>
+              <span class="tag">Europe</span>
+            </div>
+            <h3 class="card__title">Swiss Alps Explorer</h3>
+            <p class="card__text">Traverse stunning alpine trails, charming villages, and crystal-clear lakes.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 10 Days</span>
+              <span class="card__meta-item">⭐ 4.9</span>
+              <span class="card__price">$3,299</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 2 -->
+        <div class="card trip-card" data-region="asia" data-budget="4599" data-duration="7">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">New</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Beach</span>
+              <span class="tag">Relaxation</span>
+              <span class="tag">Asia</span>
+            </div>
+            <h3 class="card__title">Maldives Paradise</h3>
+            <p class="card__text">Overwater villas, pristine coral reefs, and sunsets that paint the sky.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 7 Days</span>
+              <span class="card__meta-item">⭐ 5.0</span>
+              <span class="card__price">$4,599</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 3 -->
+        <div class="card trip-card" data-region="asia" data-budget="3899" data-duration="12">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Bestseller</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Cultural</span>
+              <span class="tag">History</span>
+              <span class="tag">Asia</span>
+            </div>
+            <h3 class="card__title">Ancient Japan Trail</h3>
+            <p class="card__text">From neon streets of Tokyo to serene temples of Kyoto — 12 remarkable days.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 12 Days</span>
+              <span class="card__meta-item">⭐ 4.8</span>
+              <span class="card__price">$3,899</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 4 -->
+        <div class="card trip-card" data-region="africa" data-budget="5299" data-duration="14">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Premium</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Safari</span>
+              <span class="tag">Wildlife</span>
+              <span class="tag">Africa</span>
+            </div>
+            <h3 class="card__title">Kenya & Tanzania Safari</h3>
+            <p class="card__text">Witness the Great Migration, spot the Big Five, and camp under African stars.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 14 Days</span>
+              <span class="card__meta-item">⭐ 4.9</span>
+              <span class="card__price">$5,299</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 5 -->
+        <div class="card trip-card" data-region="americas" data-budget="2799" data-duration="8">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80');">
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Adventure</span>
+              <span class="tag">Hiking</span>
+              <span class="tag">Americas</span>
+            </div>
+            <h3 class="card__title">Patagonia Expedition</h3>
+            <p class="card__text">Trek through rugged landscapes, glaciers, and windswept plains at the end of the world.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 8 Days</span>
+              <span class="card__meta-item">⭐ 4.7</span>
+              <span class="card__price">$2,799</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 6 -->
+        <div class="card trip-card" data-region="europe" data-budget="2499" data-duration="9">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80');">
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Cultural</span>
+              <span class="tag">City</span>
+              <span class="tag">Europe</span>
+            </div>
+            <h3 class="card__title">Mediterranean Odyssey</h3>
+            <p class="card__text">Explore the coastal gems of Italy, Croatia, and Greece on this culture-rich voyage.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 9 Days</span>
+              <span class="card__meta-item">⭐ 4.8</span>
+              <span class="card__price">$2,499</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 7 -->
+        <div class="card trip-card" data-region="oceania" data-budget="3599" data-duration="11">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Trending</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Nature</span>
+              <span class="tag">Adventure</span>
+              <span class="tag">Oceania</span>
+            </div>
+            <h3 class="card__title">Australian Outback & Reef</h3>
+            <p class="card__text">From the red desert to the Great Barrier Reef — Australia's extremes in one epic trip.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 11 Days</span>
+              <span class="card__meta-item">⭐ 4.7</span>
+              <span class="card__price">$3,599</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 8 -->
+        <div class="card trip-card" data-region="arctic" data-budget="7499" data-duration="16">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1551415923-a2297c7fda79?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Exclusive</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Expedition</span>
+              <span class="tag">Wildlife</span>
+              <span class="tag">Arctic</span>
+            </div>
+            <h3 class="card__title">Antarctic Expedition</h3>
+            <p class="card__text">Cruise through icebergs, witness penguin colonies, and explore Earth's last frontier.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 16 Days</span>
+              <span class="card__meta-item">⭐ 5.0</span>
+              <span class="card__price">$7,499</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 9 -->
+        <div class="card trip-card" data-region="americas" data-budget="1899" data-duration="5">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=800&q=80');">
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Beach</span>
+              <span class="tag">Nature</span>
+              <span class="tag">Americas</span>
+            </div>
+            <h3 class="card__title">Costa Rica Escape</h3>
+            <p class="card__text">Rainforests, volcanoes, zip-lines, and Caribbean beaches in five action-packed days.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 5 Days</span>
+              <span class="card__meta-item">⭐ 4.6</span>
+              <span class="card__price">$1,899</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 10 -->
+        <div class="card trip-card" data-region="asia" data-budget="2199" data-duration="8">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Wellness</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Spiritual</span>
+              <span class="tag">Wellness</span>
+              <span class="tag">Asia</span>
+            </div>
+            <h3 class="card__title">Bali Spiritual Retreat</h3>
+            <p class="card__text">Temples, rice terraces, yoga retreats, and sacred water ceremonies on the Island of Gods.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 8 Days</span>
+              <span class="card__meta-item">⭐ 4.8</span>
+              <span class="card__price">$2,199</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 11 -->
+        <div class="card trip-card" data-region="europe" data-budget="4899" data-duration="12">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Luxury</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Cruise</span>
+              <span class="tag">Nature</span>
+              <span class="tag">Europe</span>
+            </div>
+            <h3 class="card__title">Norwegian Fjords Cruise</h3>
+            <p class="card__text">Sail through dramatic fjords, past cascading waterfalls, and beneath the midnight sun.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 12 Days</span>
+              <span class="card__meta-item">⭐ 4.9</span>
+              <span class="card__price">$4,899</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 12 -->
+        <div class="card trip-card" data-region="africa" data-budget="1799" data-duration="7">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?auto=format&fit=crop&w=800&q=80');">
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Cultural</span>
+              <span class="tag">Adventure</span>
+              <span class="tag">Africa</span>
+            </div>
+            <h3 class="card__title">Moroccan Discovery</h3>
+            <p class="card__text">Wander through vibrant souks, sleep in desert camps, and explore ancient medinas.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 7 Days</span>
+              <span class="card__meta-item">⭐ 4.7</span>
+              <span class="card__price">$1,799</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 13 -->
+        <div class="card trip-card" data-region="europe" data-budget="3499" data-duration="10">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1504829857797-ddff29c27927?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Epic</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Road Trip</span>
+              <span class="tag">Nature</span>
+              <span class="tag">Europe</span>
+            </div>
+            <h3 class="card__title">Iceland Ring Road</h3>
+            <p class="card__text">Volcanoes, geysers, glaciers, and hot springs — circle the land of fire and ice.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 10 Days</span>
+              <span class="card__meta-item">⭐ 4.9</span>
+              <span class="card__price">$3,499</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 14 -->
+        <div class="card trip-card" data-region="americas" data-budget="2599" data-duration="9">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=800&q=80');">
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">History</span>
+              <span class="tag">Hiking</span>
+              <span class="tag">Americas</span>
+            </div>
+            <h3 class="card__title">Peru & Machu Picchu</h3>
+            <p class="card__text">Hike the Inca Trail, explore Sacred Valley, and stand atop the lost city of the Incas.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 9 Days</span>
+              <span class="card__meta-item">⭐ 4.8</span>
+              <span class="card__price">$2,599</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 15 -->
+        <div class="card trip-card" data-region="oceania" data-budget="4299" data-duration="14">
+          <div class="card__img-placeholder" style="height:220px; background-image: url('https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=800&q=80');">
+            <span class="card__badge">Grand Tour</span>
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Adventure</span>
+              <span class="tag">Nature</span>
+              <span class="tag">Oceania</span>
+            </div>
+            <h3 class="card__title">New Zealand Grand Tour</h3>
+            <p class="card__text">From Milford Sound to Hobbiton — both islands, every wonder, one incredible journey.</p>
+            <div class="card__meta">
+              <span class="card__meta-item">📅 14 Days</span>
+              <span class="card__meta-item">⭐ 4.9</span>
+              <span class="card__price">$4,299</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No Results -->
+      <div class="no-results" style="display:none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <h3>No trips found</h3>
+        <p>Try adjusting your filters to discover more adventures.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="var(--clr-accent)"><polygon points="16,2 20,12 30,12 22,19 25,30 16,23 7,30 10,19 2,12 12,12"/></svg>
+            Northstar Travel
+          </div>
+          <p class="footer__desc">Award-winning travel experiences crafted with passion.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">tw</a>
+            <a href="#" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <ul class="footer__links">
+            <li><a href="trips.html">All Trips</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="#">Group Tours</a></li>
+            <li><a href="#">Private Journeys</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Support</h4>
+          <ul class="footer__links">
+            <li><a href="contact.html">Help Center</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Northstar Travel Co. All rights reserved.</span>
+        <span>Made by Arad Okanin | <a href="https://aradokanin.com" style="color:var(--clr-primary-light);">aradokanin.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
